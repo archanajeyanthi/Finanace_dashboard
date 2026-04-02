@@ -1,0 +1,263 @@
+/* ===== GLOBAL ===== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+.app {
+  padding: 20px;
+  background: #f5f7fb;
+  color: #1f2937;
+  min-height: 100vh;
+  transition: 0.3s;
+}
+
+/* ===== HEADINGS ===== */
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+
+h2 {
+  margin-top: 40px;
+}
+
+/* ===== SELECT ===== */
+select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+}
+
+/* ===== CARDS ===== */
+
+.card p {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.card-container {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.card {
+  flex: 1; /* all cards equal width */
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center; /* center title + text */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+.card:nth-child(1) {
+  background: #eef2ff; 
+}
+
+.card:nth-child(2) {
+  background: #ecfdf5; 
+}
+
+.card:nth-child(3) {
+  background: #fef2f2; 
+}
+
+/* ===== COLORS ===== */
+.balance { color: #4F46E5; }
+.income { color: #22C55E; }
+.expense { color: #EF4444; }
+.balance {
+  color: #4F46E5;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.income {
+  color: #22C55E;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.expense {
+  color: #EF4444;
+  font-size: 20px;
+  font-weight: bold;
+}
+/* Card background colors */
+.card:nth-child(1) {
+  background: #eef2ff; 
+}
+
+.card:nth-child(2) {
+  background: #ecfdf5; 
+}
+
+.card:nth-child(3) {
+  background: #fef2f2; 
+}
+
+/* Text colors */
+.balance { color: #4F46E5; }
+.income { color: #22C55E; }
+.expense { color: #EF4444; }
+
+/* ===== CHART ===== */
+.chart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+.chart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* ✅ centers chart */
+}
+.chart-container {
+  margin-top: 30px;
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 12px;
+}
+
+th {
+  background: #4F46E5;
+  color: white;
+  text-align: left;
+}
+
+tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+tr:hover {
+  background: #e0e7ff;
+}
+
+td:nth-child(2) {
+  text-align: right;
+}
+
+/* ===== MODAL ===== */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.form {
+  background: white;
+  padding: 20px;
+  margin: 100px auto;
+  width: 300px;
+  border-radius: 10px;
+}
+
+/* ===== DARK MODE (FIXED) ===== */
+.app.dark {
+  background: #111827;
+  color: white;
+}
+
+/* Cards */
+.app.dark .card {
+  background: #1f2937;
+  color: white;
+}
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+
+.app.dark .chart-container {
+  background: #1f2937;
+}
+
+
+.app.dark table {
+  background: #1f2937;
+  color: white;
+}
+
+td:nth-child(2),
+th:nth-child(2) {
+  text-align: left;
+  padding-left: 15px;
+  font-weight: 500;
+}
+.app.dark th {
+  background: #374151;
+}
+
+.app.dark tr:nth-child(even) {
+  background: #111827;
+}
+
+.app.dark tr:hover {
+  background: #374151;
+}
+
+.app.dark .form {
+  background: #1f2937;
+  color: white;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+  @media (max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+  }
+}
+button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #4F46E5;
+  color: white;
+  cursor: pointer;
+}
+
+}
